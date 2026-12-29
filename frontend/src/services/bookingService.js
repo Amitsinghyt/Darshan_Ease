@@ -1,16 +1,15 @@
 import API from './api';
 
-export const createBooking = async (bookingData) => {
-  const { data } = await API.post('/bookings', bookingData);
-  return data;
-};
+export const createBooking    = (data) => API.post('/bookings', data).then(r => r.data);
+export const getMyBookings    = ()     => API.get('/bookings').then(r => r.data);
+export const getBookingById   = (id)   => API.get(`/bookings/${id}`).then(r => r.data);
+export const cancelBooking    = (id)   => API.delete(`/bookings/${id}`).then(r => r.data);
+export const getAllBookings    = ()     => API.get('/bookings/all').then(r => r.data);
 
-export const getMyBookings = async () => {
-  const { data } = await API.get('/bookings');
-  return data;
-};
+export const getTicketByBookingId = (bookingId) =>
+  API.get(`/tickets/booking/${bookingId}`).then(r => r.data);
 
-export const getTicketByBookingId = async (bookingId) => {
-  const { data } = await API.get(`/tickets/${bookingId}`);
-  return data;
-};
+// Analytics
+export const getDashboardStats  = () => API.get('/analytics/dashboard').then(r => r.data);
+export const getCrowdPrediction = (templeId) =>
+  API.get(`/analytics/crowd/${templeId}`).then(r => r.data);

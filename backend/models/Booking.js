@@ -12,14 +12,18 @@ const bookingSchema = mongoose.Schema(
       required: true,
       ref: 'DarshanSlot',
     },
-    bookingDate: { type: Date, default: Date.now },
-    totalAmount: { type: Number, required: true },
+    bookingDate:          { type: Date, default: Date.now },
+    totalAmount:          { type: Number, required: true },
     status: {
       type: String,
       required: true,
       enum: ['Pending', 'Confirmed', 'Cancelled'],
       default: 'Pending',
     },
+    // Queue / token system
+    tokenNumber:          { type: String, default: '' },   // e.g. "A102"
+    queuePosition:        { type: Number, default: 0 },
+    estimatedWaitMinutes: { type: Number, default: 0 },
   },
   { timestamps: true }
 );

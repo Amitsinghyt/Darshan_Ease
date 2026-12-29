@@ -133,6 +133,19 @@ const TicketPage = () => {
             <p className="qr-label">Scan at temple entry</p>
           </div>
 
+          {booking?.tokenNumber && (
+            <div className="ticket-queue-info">
+              <div className="tqi-item">
+                <span>Queue Token</span>
+                <strong>{booking.tokenNumber}</strong>
+              </div>
+              <div className="tqi-item">
+                <span>Position</span>
+                <strong>#{booking.queuePosition}</strong>
+              </div>
+            </div>
+          )}
+
           <div className="ticket-amount">
             <span>Amount Paid</span>
             <span className="amount-value">₹{booking?.totalAmount}</span>

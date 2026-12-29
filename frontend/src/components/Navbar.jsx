@@ -1,115 +1,111 @@
-import React, { useContext } from 'react';
-import { Link, useNavigate, useLocation } from 'react-router-dom';
+import React, { useContext, useState, useRef, useEffect } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
-import { logout } from '../services/authService';
-import { 
-  Home, 
-  Calendar, 
-  LayoutDashboard, 
-  History, 
-  Settings, 
-  Clock, 
-  User, 
-  LogOut,
-  MapPin
-} from 'lucide-react';
+import { Menu, X, User, LogOut, LayoutDashboard, Ticket, MapPin, ChevronDown } from 'lucide-react';
 
 const Navbar = () => {
   const { userInfo, setUserInfo } = useContext(AuthContext);
   const navigate = useNavigate();
-  const location = useLocation();
+  const [menuOpen,   setMenuOpen]   = useState(false);
+  const [dropOpen,   setDropOpen]   = useState(false);
+  const dropRef = useRef(null);
+
+  // Close dropdown when clicking outside
+  useEffect(() => {
+    const handler = (e) => {
+      if (dropRef.current && !dropRef.current.contains(e.target)) setDropOpen(false);
+    };
+    document.addEventListener('mousedown', handler);
+    return () => document.removeEventListener('mousedown', handler);
+  }, []);
 
   const handleLogout = () => {
-    logout();
     setUserInfo(null);
-    navigate('/login');
+    navigate('/');
+    setMenuOpen(false);
+    setDropOpen(false);
   };
 
-  const isActive = (path) => location.pathname === path;
-
-  const NavLink = ({ to, icon: Icon, children }) => (
-    <li>
-      <Link 
-        to={to} 
-        className={`nav-link ${isActive(to) ? 'active' : ''}`}
-      >
-        <Icon size={18} />
-        <span>{children}</span>
-      </Link>
-    </li>
-  );
+  const role = userInfo?.role;
 
   return (
-    <header className="navbar">
-      <div className="container nav-container">
-        <Link to="/" className="logo">
-          <MapPin className="logo-icon" size={24} />
-          <span>Darshan Ease</span>
+    <nav className="navbar">
+      <div className="container navbar-inner">
+        {/* Logo */}
+        <Link to="/" className="navbar-logo" onClick={() => setMenuOpen(false)}>
+          🕌 <span>Darshan<strong>Ease</strong></span>
         </Link>
-        
-        <nav>
-          <ul className="nav-links">
-            {/* Public / Unauthenticated Navigation */}
-            {!userInfo && (
-              <>
-                <NavLink to="/" icon={Home}>Home</NavLink>
-                <NavLink to="/temples" icon={Calendar}>Darshan Booking</NavLink>
-              </>
-            )}
 
-            {/* Authenticated Navigation based on Role */}
-            {userInfo && (
-              <>
-                {userInfo.role === 'User' && (
-                  <>
-                    <NavLink to="/temples" icon={LayoutDashboard}>Dashboard</NavLink>
-                    <NavLink to="/history" icon={History}>My Bookings</NavLink>
-                  </>
-                )}
-                
-                {userInfo.role === 'Organizer' && (
-                  <>
-                    <NavLink to="/organizer" icon={LayoutDashboard}>Dashboard</NavLink>
-                    <NavLink to="/organizer" icon={Clock}>Manage Slots</NavLink>
-                  </>
-                )}
+        {/* Desktop nav links */}
+        <div className="navbar-links">
+          <Link to="/temples" className="nav-link"><MapPin size={15} /> Temples</Link>
 
-                {userInfo.role === 'Admin' && (
-                  <>
-                    <NavLink to="/admin" icon={LayoutDashboard}>Dashboard</NavLink>
-                    <NavLink to="/admin" icon={Settings}>Management</NavLink>
-                  </>
-                )}
-              </>
-            )}
-          </ul>
-        </nav>
-
-        <ul className="nav-actions">
           {userInfo ? (
             <>
-              <li className="user-profile">
-                <div className="avatar">
-                  <User size={18} />
-                </div>
-                <span className="user-name">{userInfo.name.split(' ')[0]}</span>
-              </li>
-              <li>
-                <button onClick={handleLogout} className="btn btn-logout" title="Logout">
-                  <LogOut size={18} />
-                  <span>Logout</span>
+              <Link to="/history"   className="nav-link"><Ticket size={15} /> My Bookings</Link>
+
+              {role === 'Admin'     && <Link to="/admin"     className="nav-link">⚙️ Admin</Link>}
+              {role === 'Organizer' && <Link to="/organizer" className="nav-link">🗓 Organizer</Link>}
+
+              {/* Profile dropdown */}
+              <div className="nav-dropdown" ref={dropRef}>
+                <button className="nav-avatar-btn" onClick={() => setDropOpen(p => !p)}>
+                  <div className="nav-avatar">{userInfo.name?.[0]?.toUpperCase() || 'U'}</div>
+                  <span className="nav-name">{userInfo.name?.split(' ')[0]}</span>
+                  <ChevronDown size={14} className={dropOpen ? 'rotated' : ''} />
                 </button>
-              </li>
+                {dropOpen && (
+                  <div className="nav-dropdown-menu fade-in">
+                    <Link to="/dashboard" className="nav-dropdown-item" onClick={() => setDropOpen(false)}>
+                      <LayoutDashboard size={14} /> Dashboard
+                    </Link>
+                    <Link to="/profile" className="nav-dropdown-item" onClick={() => setDropOpen(false)}>
+                      <User size={14} /> My Profile
+                    </Link>
+                    <div className="nav-dropdown-divider" />
+                    <button className="nav-dropdown-item nav-logout" onClick={handleLogout}>
+                      <LogOut size={14} /> Logout
+                    </button>
+                  </div>
+                )}
+              </div>
             </>
           ) : (
             <>
-              <li><Link to="/login" className="login-link">Login</Link></li>
-              <li><Link to="/register" className="btn btn-primary">Register</Link></li>
+              <Link to="/login"    className="nav-link">Login</Link>
+              <Link to="/register" className="btn btn-primary nav-cta">Get Started</Link>
             </>
           )}
-        </ul>
+        </div>
+
+        {/* Mobile hamburger */}
+        <button className="nav-hamburger" onClick={() => setMenuOpen(p => !p)} aria-label="Toggle menu">
+          {menuOpen ? <X size={22} /> : <Menu size={22} />}
+        </button>
       </div>
-    </header>
+
+      {/* Mobile menu */}
+      {menuOpen && (
+        <div className="nav-mobile-menu fade-in">
+          <Link to="/temples"   className="nav-mobile-link" onClick={() => setMenuOpen(false)}><MapPin size={15} /> Temples</Link>
+          {userInfo ? (
+            <>
+              <Link to="/dashboard" className="nav-mobile-link" onClick={() => setMenuOpen(false)}><LayoutDashboard size={15} /> Dashboard</Link>
+              <Link to="/history"   className="nav-mobile-link" onClick={() => setMenuOpen(false)}><Ticket size={15} /> My Bookings</Link>
+              <Link to="/profile"   className="nav-mobile-link" onClick={() => setMenuOpen(false)}><User size={15} /> My Profile</Link>
+              {role === 'Admin'     && <Link to="/admin"     className="nav-mobile-link" onClick={() => setMenuOpen(false)}>⚙️ Admin</Link>}
+              {role === 'Organizer' && <Link to="/organizer" className="nav-mobile-link" onClick={() => setMenuOpen(false)}>🗓 Organizer</Link>}
+              <button className="nav-mobile-link nav-logout" onClick={handleLogout}><LogOut size={15} /> Logout</button>
+            </>
+          ) : (
+            <>
+              <Link to="/login"    className="nav-mobile-link" onClick={() => setMenuOpen(false)}>Login</Link>
+              <Link to="/register" className="nav-mobile-link" onClick={() => setMenuOpen(false)}>Register</Link>
+            </>
+          )}
+        </div>
+      )}
+    </nav>
   );
 };
 

@@ -1,11 +1,25 @@
 const Temple = require('../models/Temple');
 
-// @desc    Get all temples
-// @route   GET /api/temples
+// @desc    Get all temples with search/filter
+// @route   GET /api/temples?city=&state=&category=&sort=&q=
 // @access  Public
 const getTemples = async (req, res) => {
   try {
-    const temples = await Temple.find({});
+    const { city, state, category, sort, q } = req.query;
+    const filter = { isActive: true };
+
+    if (q)        filter.templeName = { $regex: q, $options: 'i' };
+    if (city)     filter.city       = { $regex: city, $options: 'i' };
+    if (state)    filter.state      = { $regex: state, $options: 'i' };
+    if (category) filter.category   = category;
+
+    let query = Temple.find(filter);
+
+    if (sort === 'rating')   query = query.sort({ rating: -1 });
+    else if (sort === 'popular') query = query.sort({ totalVisitors: -1 });
+    else                         query = query.sort({ createdAt: -1 });
+
+    const temples = await query;
     res.json(temples);
   } catch (error) {
     res.status(500).json({ message: error.message });
@@ -32,18 +46,18 @@ const getTempleById = async (req, res) => {
 // @route   POST /api/temples
 // @access  Private/Admin
 const createTemple = async (req, res) => {
-  const { templeName, location, darshanStartTime, darshanEndTime, description, image } = req.body;
+  const {
+    templeName, location, city, state, category,
+    darshanStartTime, darshanEndTime, description, image,
+    rating, dressCode, entryFee, nearbyServices, travelOptions,
+  } = req.body;
 
   try {
     const temple = new Temple({
-      templeName,
-      location,
-      darshanStartTime,
-      darshanEndTime,
-      description,
-      image,
+      templeName, location, city, state, category,
+      darshanStartTime, darshanEndTime, description, image,
+      rating, dressCode, entryFee, nearbyServices, travelOptions,
     });
-
     const createdTemple = await temple.save();
     res.status(201).json(createdTemple);
   } catch (error) {
@@ -55,19 +69,10 @@ const createTemple = async (req, res) => {
 // @route   PUT /api/temples/:id
 // @access  Private/Admin
 const updateTemple = async (req, res) => {
-  const { templeName, location, darshanStartTime, darshanEndTime, description, image } = req.body;
-
   try {
     const temple = await Temple.findById(req.params.id);
-
     if (temple) {
-      temple.templeName = templeName || temple.templeName;
-      temple.location = location || temple.location;
-      temple.darshanStartTime = darshanStartTime || temple.darshanStartTime;
-      temple.darshanEndTime = darshanEndTime || temple.darshanEndTime;
-      temple.description = description || temple.description;
-      temple.image = image || temple.image;
-
+      Object.assign(temple, req.body);
       const updatedTemple = await temple.save();
       res.json(updatedTemple);
     } else {
@@ -84,9 +89,8 @@ const updateTemple = async (req, res) => {
 const deleteTemple = async (req, res) => {
   try {
     const temple = await Temple.findById(req.params.id);
-
     if (temple) {
-      await temple.remove();
+      await temple.deleteOne();
       res.json({ message: 'Temple removed' });
     } else {
       res.status(404).json({ message: 'Temple not found' });

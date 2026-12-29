@@ -1,173 +1,266 @@
-import React, { useState, useEffect } from 'react';
-import { getTemples } from '../services/templeService';
-import API from '../services/api';
-import { Plus, Trash, Edit, MapPin, Search, Clock } from 'lucide-react';
+import React, { useState, useEffect, useContext } from 'react';
+import { AuthContext } from '../context/AuthContext';
+import { useNavigate } from 'react-router-dom';
+import { getDashboardStats, getAllBookings } from '../services/bookingService';
+import {
+  LineChart, Line, BarChart, Bar, PieChart, Pie, Cell,
+  XAxis, YAxis, Tooltip, ResponsiveContainer, Legend
+} from 'recharts';
+import {
+  Users, Ticket, TrendingUp, IndianRupee, Calendar,
+  MapPin, Clock, CheckCircle, XCircle, LayoutDashboard,
+  RefreshCw
+} from 'lucide-react';
+
+const PIE_COLORS = { Confirmed: '#22c55e', Pending: '#f59e0b', Cancelled: '#ef4444' };
+const LINE_COLOR = '#a78bfa';
 
 const AdminDashboard = () => {
-  const [temples, setTemples] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [showAddForm, setShowAddForm] = useState(false);
-  const [formData, setFormData] = useState({
-    templeName: '',
-    location: '',
-    darshanStartTime: '06:00',
-    darshanEndTime: '20:00',
-    description: '',
-    image: ''
-  });
+  const { userInfo } = useContext(AuthContext);
+  const navigate     = useNavigate();
+  const [stats,     setStats]     = useState(null);
+  const [daily,     setDaily]     = useState([]);
+  const [pie,       setPie]       = useState([]);
+  const [recent,    setRecent]    = useState([]);
+  const [loading,   setLoading]   = useState(true);
+  const [activeTab, setActiveTab] = useState('overview');
 
   useEffect(() => {
-    fetchTemples();
-  }, []);
+    if (!userInfo || userInfo.role !== 'Admin') { navigate('/'); return; }
+    loadData();
+  }, [userInfo]);
 
-  const fetchTemples = async () => {
+  const loadData = async () => {
+    setLoading(true);
     try {
-      const data = await getTemples();
-      setTemples(data);
-    } catch (err) {
-      console.error(err);
-    } finally {
-      setLoading(false);
-    }
+      const data = await getDashboardStats();
+      setStats(data.stats);
+      setDaily(data.dailyBookings);
+      setPie(data.statusBreakdown);
+      setRecent(data.recentBookings);
+    } catch { /* fallback: show empty */ }
+    finally { setLoading(false); }
   };
 
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    try {
-      await API.post('/temples', formData);
-      setShowAddForm(false);
-      setFormData({
-        templeName: '',
-        location: '',
-        darshanStartTime: '06:00',
-        darshanEndTime: '20:00',
-        description: '',
-        image: ''
-      });
-      fetchTemples();
-    } catch (err) {
-      alert(err.response?.data?.message || 'Failed to create temple');
-    }
-  };
-
-  const handleDelete = async (id) => {
-    if (window.confirm('Are you sure you want to delete this temple? This will remove all associated slots and bookings.')) {
-      try {
-        await API.delete(`/temples/${id}`);
-        fetchTemples();
-      } catch (err) {
-        alert('Failed to delete temple');
-      }
-    }
-  };
-
-  if (loading) {
-    return (
-      <div className="page-loader">
-        <div className="spinner" />
-        <p>Loading Admin Dashboard...</p>
-      </div>
-    );
-  }
+  if (loading) return (
+    <div className="page-loader"><div className="spinner" /><p>Loading admin dashboard…</p></div>
+  );
 
   return (
-    <div className="container page-section">
-      <div className="dashboard-header fade-in">
-        <h1 className="page-title">Admin Dashboard</h1>
-        <button onClick={() => setShowAddForm(!showAddForm)} className="btn btn-primary">
-          {showAddForm ? 'Cancel' : (
-            <><Plus size={18} /> Add New Temple</>
-          )}
-        </button>
-      </div>
+    <div className="admin-dashboard fade-in">
+      <div className="container">
+        {/* ── Header ── */}
+        <div className="admin-header">
+          <div>
+            <h1><LayoutDashboard size={24} /> Admin Dashboard</h1>
+            <p>Manage temples, slots, and bookings</p>
+          </div>
+          <button className="btn btn-outline" onClick={loadData}>
+            <RefreshCw size={16} /> Refresh
+          </button>
+        </div>
 
-      {showAddForm && (
-        <div className="card fade-in" style={{ padding: '32px', marginBottom: '40px' }}>
-          <h3 style={{ marginBottom: '20px' }}>Register New Temple</h3>
-          <form onSubmit={handleSubmit}>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
-              <div className="form-group">
-                <label>Temple Name</label>
-                <input name="templeName" value={formData.templeName} onChange={handleChange} required placeholder="e.g. Somnath Temple" />
+        {/* ── KPI Cards ── */}
+        <div className="admin-kpi-grid">
+          <div className="kpi-card kpi-blue">
+            <Ticket size={28} />
+            <div className="kpi-value">{stats?.totalBookings ?? 0}</div>
+            <div className="kpi-label">Total Bookings</div>
+          </div>
+          <div className="kpi-card kpi-green">
+            <IndianRupee size={28} />
+            <div className="kpi-value">₹{(stats?.totalRevenue ?? 0).toLocaleString('en-IN')}</div>
+            <div className="kpi-label">Total Revenue</div>
+          </div>
+          <div className="kpi-card kpi-orange">
+            <Calendar size={28} />
+            <div className="kpi-value">{stats?.todayBookings ?? 0}</div>
+            <div className="kpi-label">Today's Visitors</div>
+          </div>
+          <div className="kpi-card kpi-purple">
+            <Users size={28} />
+            <div className="kpi-value">{stats?.totalUsers ?? 0}</div>
+            <div className="kpi-label">Registered Users</div>
+          </div>
+        </div>
+
+        {/* ── Tabs ── */}
+        <div className="admin-tabs">
+          {['overview', 'bookings'].map(t => (
+            <button
+              key={t}
+              className={`admin-tab ${activeTab === t ? 'active' : ''}`}
+              onClick={() => setActiveTab(t)}
+            >
+              {t === 'overview' ? '📊 Overview' : '📋 All Bookings'}
+            </button>
+          ))}
+        </div>
+
+        {activeTab === 'overview' && (
+          <>
+            {/* ── Charts Row ── */}
+            <div className="admin-charts-grid">
+              {/* Line chart */}
+              <div className="card chart-card">
+                <h3 className="chart-title"><TrendingUp size={16} /> Bookings (Last 7 Days)</h3>
+                <ResponsiveContainer width="100%" height={220}>
+                  <LineChart data={daily}>
+                    <XAxis dataKey="date" tick={{ fontSize: 11 }} />
+                    <YAxis tick={{ fontSize: 11 }} allowDecimals={false} />
+                    <Tooltip />
+                    <Line type="monotone" dataKey="bookings" stroke={LINE_COLOR} strokeWidth={2.5} dot={{ r: 4 }} />
+                  </LineChart>
+                </ResponsiveContainer>
               </div>
-              <div className="form-group">
-                <label>Location</label>
-                <input name="location" value={formData.location} onChange={handleChange} required placeholder="e.g. Veraval, Gujarat" />
-              </div>
-              <div className="form-group">
-                <label>Darshan Start Time</label>
-                <input type="time" name="darshanStartTime" value={formData.darshanStartTime} onChange={handleChange} required />
-              </div>
-              <div className="form-group">
-                <label>Darshan End Time</label>
-                <input type="time" name="darshanEndTime" value={formData.darshanEndTime} onChange={handleChange} required />
-              </div>
-              <div className="form-group" style={{ gridColumn: 'span 2' }}>
-                <label>Image URL</label>
-                <input name="image" value={formData.image} onChange={handleChange} placeholder="https://example.com/image.jpg" />
-              </div>
-              <div className="form-group" style={{ gridColumn: 'span 2' }}>
-                <label>Description</label>
-                <textarea name="description" value={formData.description} onChange={handleChange} rows="3" placeholder="Brief history or significance..."></textarea>
+
+              {/* Pie chart */}
+              <div className="card chart-card">
+                <h3 className="chart-title">Booking Status</h3>
+                <ResponsiveContainer width="100%" height={220}>
+                  <PieChart>
+                    <Pie
+                      data={pie.length ? pie : [{ name: 'No Data', value: 1 }]}
+                      cx="50%" cy="50%"
+                      innerRadius={55} outerRadius={85}
+                      paddingAngle={3} dataKey="value"
+                      label={({ name, percent }) => `${name} ${(percent * 100).toFixed(0)}%`}
+                      labelLine={false}
+                    >
+                      {pie.map((entry, i) => (
+                        <Cell key={i} fill={PIE_COLORS[entry.name] || '#a78bfa'} />
+                      ))}
+                    </Pie>
+                    <Tooltip />
+                    <Legend />
+                  </PieChart>
+                </ResponsiveContainer>
               </div>
             </div>
-            <button type="submit" className="btn btn-primary" style={{ width: '100%', marginTop: '10px' }}>Create Temple Profile</button>
-          </form>
-        </div>
-      )}
 
-      <div className="dashboard-content fade-in">
-        <h3 style={{ marginBottom: '20px' }}>Temple Directory</h3>
-        {temples.length === 0 ? (
-          <div className="card empty-state"><p>No temples registered yet.</p></div>
-        ) : (
-          <div className="table-wrap">
-            <table className="data-table">
-              <thead>
-                <tr>
-                  <th>Temple Details</th>
-                  <th>Location</th>
-                  <th>Darshan Hours</th>
-                  <th>Actions</th>
-                </tr>
-              </thead>
-              <tbody>
-                {temples.map(temple => (
-                  <tr key={temple._id}>
-                    <td>
-                      <div style={{ fontWeight: '600' }}>{temple.templeName}</div>
-                    </td>
-                    <td>
-                      <div className="meta-item">
-                        <MapPin size={14} /> {temple.location}
-                      </div>
-                    </td>
-                    <td>
-                      <div className="meta-item">
-                        <Clock size={14} /> {temple.darshanStartTime} - {temple.darshanEndTime}
-                      </div>
-                    </td>
-                    <td>
-                      <div className="actions-cell">
-                        <button className="icon-btn edit" title="Edit Temple">
-                          <Edit size={18} />
-                        </button>
-                        <button onClick={() => handleDelete(temple._id)} className="icon-btn delete" title="Delete Temple">
-                          <Trash size={18} />
-                        </button>
-                      </div>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+            {/* Recent bookings */}
+            <div className="card" style={{ marginTop: '1.5rem' }}>
+              <h3 style={{ padding: '1rem 1.25rem', borderBottom: '1px solid var(--border)' }}>
+                Recent Bookings
+              </h3>
+              <div className="admin-table-wrap">
+                <table className="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Devotee</th>
+                      <th>Temple</th>
+                      <th>Date</th>
+                      <th>Time</th>
+                      <th>Amount</th>
+                      <th>Token</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {recent.length === 0 ? (
+                      <tr><td colSpan={7} style={{ textAlign: 'center', padding: '2rem', opacity: 0.5 }}>No bookings yet</td></tr>
+                    ) : recent.map(b => (
+                      <tr key={b._id}>
+                        <td>
+                          <div className="at-user">
+                            <div className="at-avatar">{b.userId?.name?.[0] || 'U'}</div>
+                            <div>
+                              <div>{b.userId?.name}</div>
+                              <div style={{ fontSize: '0.72rem', opacity: 0.6 }}>{b.userId?.email}</div>
+                            </div>
+                          </div>
+                        </td>
+                        <td>{b.slotId?.templeId?.templeName}</td>
+                        <td>{b.slotId?.date ? new Date(b.slotId.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) : '-'}</td>
+                        <td>{b.slotId?.startTime}</td>
+                        <td>₹{b.totalAmount}</td>
+                        <td><code>{b.tokenNumber || '-'}</code></td>
+                        <td><span className={`status-badge status-${b.status?.toLowerCase()}`}>{b.status}</span></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </>
+        )}
+
+        {activeTab === 'bookings' && (
+          <AllBookingsTab />
         )}
       </div>
+    </div>
+  );
+};
+
+// ── All Bookings sub-tab ───────────────────────────────────────────────────
+const AllBookingsTab = () => {
+  const [bookings, setBookings] = useState([]);
+  const [search,   setSearch]   = useState('');
+  const [loading,  setLoading]  = useState(true);
+
+  useEffect(() => {
+    getAllBookings().then(setBookings).catch(() => {}).finally(() => setLoading(false));
+  }, []);
+
+  const filtered = bookings.filter(b =>
+    !search ||
+    b.userId?.name?.toLowerCase().includes(search.toLowerCase()) ||
+    b.slotId?.templeId?.templeName?.toLowerCase().includes(search.toLowerCase()) ||
+    b.tokenNumber?.toLowerCase().includes(search.toLowerCase())
+  );
+
+  return (
+    <div className="card" style={{ marginTop: '1rem' }}>
+      <div style={{ padding: '1rem 1.25rem', borderBottom: '1px solid var(--border)', display: 'flex', gap: '1rem', alignItems: 'center' }}>
+        <input
+          type="text"
+          placeholder="Search by name, temple or token…"
+          value={search}
+          onChange={e => setSearch(e.target.value)}
+          className="form-input"
+          style={{ maxWidth: '360px' }}
+        />
+        <span style={{ opacity: 0.6, fontSize: '0.85rem' }}>{filtered.length} results</span>
+      </div>
+      {loading ? (
+        <div style={{ padding: '3rem', textAlign: 'center' }}><div className="spinner" style={{ margin: '0 auto' }} /></div>
+      ) : (
+        <div className="admin-table-wrap">
+          <table className="admin-table">
+            <thead>
+              <tr>
+                <th>Devotee</th><th>Temple</th><th>Date</th><th>Slot</th>
+                <th>Token</th><th>Queue Pos</th><th>Amount</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {filtered.length === 0 ? (
+                <tr><td colSpan={8} style={{ textAlign: 'center', padding: '2rem', opacity: 0.5 }}>No bookings</td></tr>
+              ) : filtered.map(b => (
+                <tr key={b._id}>
+                  <td>
+                    <div className="at-user">
+                      <div className="at-avatar">{b.userId?.name?.[0] || 'U'}</div>
+                      <div>
+                        <div>{b.userId?.name}</div>
+                        <div style={{ fontSize: '0.72rem', opacity: 0.6 }}>{b.userId?.phone}</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>{b.slotId?.templeId?.templeName}</td>
+                  <td>{b.slotId?.date ? new Date(b.slotId.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) : '-'}</td>
+                  <td>{b.slotId?.startTime}</td>
+                  <td><code>{b.tokenNumber || '-'}</code></td>
+                  <td>#{b.queuePosition || '-'}</td>
+                  <td>₹{b.totalAmount}</td>
+                  <td><span className={`status-badge status-${b.status?.toLowerCase()}`}>{b.status}</span></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
     </div>
   );
 };

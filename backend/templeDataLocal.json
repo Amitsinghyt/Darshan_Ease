@@ -3,240 +3,2560 @@
     "templeName": "Ram Mandir",
     "location": "Ayodhya, Uttar Pradesh",
     "search": "Ram Mandir, Ayodhya",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg/1280px-Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg/1280px-Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "category": "Vishnu",
+    "rating": "4.5",
+    "totalVisitors": 570475,
+    "description": "The sacred Ram Mandir located in Ayodhya, Uttar Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Badrinath Temple",
     "location": "Chamoli, Uttarakhand",
     "search": "Badrinath Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Badrinath_Temple_%2C_Uttarakhand.jpg/1280px-Badrinath_Temple_%2C_Uttarakhand.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Badrinath_Temple_%2C_Uttarakhand.jpg/1280px-Badrinath_Temple_%2C_Uttarakhand.jpg",
+    "city": "Chamoli",
+    "state": "Uttarakhand",
+    "category": "Other",
+    "rating": "4.5",
+    "totalVisitors": 202811,
+    "description": "The sacred Badrinath Temple located in Chamoli, Uttarakhand is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Sun Temple",
     "location": "Konark, Odisha",
     "search": "Konark Sun Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
+    "city": "Konark",
+    "state": "Odisha",
+    "category": "Other",
+    "rating": "4.8",
+    "totalVisitors": 1169633,
+    "description": "The sacred Sun Temple located in Konark, Odisha is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Brihadeeswara Temple",
     "location": "Thanjavur, Tamil Nadu",
     "search": "Brihadisvara Temple, Thanjavur",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Thanjavur_2.jpg/1280px-Thanjavur_2.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Thanjavur_2.jpg/1280px-Thanjavur_2.jpg",
+    "city": "Thanjavur",
+    "state": "Tamil Nadu",
+    "category": "Other",
+    "rating": "4.9",
+    "totalVisitors": 4175208,
+    "description": "The sacred Brihadeeswara Temple located in Thanjavur, Tamil Nadu is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Somnath Temple",
     "location": "Somnath Gujarat",
     "search": "Somnath temple",
-    "image": "/temple-images/somnath-temple-1773071901281.jpg"
+    "image": "/temple-images/somnath-temple-1773071901281.jpg",
+    "city": "Somnath",
+    "state": "Gujarat",
+    "category": "Shiva",
+    "rating": "4.8",
+    "totalVisitors": 1661729,
+    "description": "The sacred Somnath Temple located in Somnath, Gujarat is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Kedarnath Temple",
     "location": "Rudraprayag, Uttarakhand",
     "search": "Kedarnath Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/1280px-Kedarnath_Temple_in_Rainy_season.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/1280px-Kedarnath_Temple_in_Rainy_season.jpg",
+    "city": "Rudraprayag",
+    "state": "Uttarakhand",
+    "category": "Other",
+    "rating": "4.3",
+    "totalVisitors": 3219038,
+    "description": "The sacred Kedarnath Temple located in Rudraprayag, Uttarakhand is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Sanchi Stupa",
     "location": "Sanchi, Madhya Pradesh",
     "search": "Sanchi",
-    "image": "/temple-images/sanchi-stupa-1773071902875.jpg"
+    "image": "/temple-images/sanchi-stupa-1773071902875.jpg",
+    "city": "Sanchi",
+    "state": "Madhya Pradesh",
+    "category": "Other",
+    "rating": "4.6",
+    "totalVisitors": 1883408,
+    "description": "The sacred Sanchi Stupa located in Sanchi, Madhya Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Ramanathaswamy Temple",
     "location": "Rameshwaram, Tamil Nadu",
     "search": "Ramanathaswamy Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ramanathaswamy_temple7.JPG/1280px-Ramanathaswamy_temple7.JPG"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ramanathaswamy_temple7.JPG/1280px-Ramanathaswamy_temple7.JPG",
+    "city": "Rameshwaram",
+    "state": "Tamil Nadu",
+    "category": "Vishnu",
+    "rating": "5.0",
+    "totalVisitors": 2672259,
+    "description": "The sacred Ramanathaswamy Temple located in Rameshwaram, Tamil Nadu is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Vaishno Devi Temple",
     "location": "Katra, Jammu and Kahsmir",
     "search": "Vaishno Devi",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Vaishno_devi.jpg/1280px-Vaishno_devi.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Vaishno_devi.jpg/1280px-Vaishno_devi.jpg",
+    "city": "Katra",
+    "state": "Jammu and Kashmir",
+    "category": "Devi",
+    "rating": "5.0",
+    "totalVisitors": 3100481,
+    "description": "The sacred Vaishno Devi Temple located in Katra, Jammu and Kashmir is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Siddhivinayak Temple",
     "location": "Mumbai, Maharashtra",
     "search": "Siddhivinayak Temple, Mumbai",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shree_Siddhivinayak_Temple_Mumbai.jpg/1280px-Shree_Siddhivinayak_Temple_Mumbai.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shree_Siddhivinayak_Temple_Mumbai.jpg/1280px-Shree_Siddhivinayak_Temple_Mumbai.jpg",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "category": "Ganesha",
+    "rating": "4.4",
+    "totalVisitors": 1085705,
+    "description": "The sacred Siddhivinayak Temple located in Mumbai, Maharashtra is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Gangotri Temple",
     "location": "Uttarkashi, Uttarakhand",
     "search": "Gangotri",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangotri_%28ganga_river%29.jpg/1280px-Gangotri_%28ganga_river%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangotri_%28ganga_river%29.jpg/1280px-Gangotri_%28ganga_river%29.jpg",
+    "city": "Uttarkashi",
+    "state": "Uttarakhand",
+    "category": "Other",
+    "rating": "4.3",
+    "totalVisitors": 1798293,
+    "description": "The sacred Gangotri Temple located in Uttarkashi, Uttarakhand is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Golden Temple",
     "location": "Amritsar, Punjab",
     "search": "Golden Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/1280px-The_Golden_Temple_of_Amrithsar_7.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/1280px-The_Golden_Temple_of_Amrithsar_7.jpg",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "category": "Other",
+    "rating": "4.7",
+    "totalVisitors": 2182979,
+    "description": "The sacred Golden Temple located in Amritsar, Punjab is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Kashi Vishwanath Temple",
     "location": "Varanasi, Uttar Pradesh",
     "search": "Kashi Vishwanath Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kashi_Vishwanath.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kashi_Vishwanath.jpg",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "category": "Shiva",
+    "rating": "4.3",
+    "totalVisitors": 1625184,
+    "description": "The sacred Kashi Vishwanath Temple located in Varanasi, Uttar Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Shri Jagannath Temple",
     "location": "Puri, Odisha",
     "search": "Jagannath Temple, Puri",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/1280px-Shri_Jagannath_temple.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/1280px-Shri_Jagannath_temple.jpg",
+    "city": "Puri",
+    "state": "Odisha",
+    "category": "Other",
+    "rating": "4.5",
+    "totalVisitors": 2804195,
+    "description": "The sacred Shri Jagannath Temple located in Puri, Odisha is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Yamunotri Temple",
     "location": "Uttarkashi, Uttarakhand",
     "search": "Yamunotri",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Yamuna_at_Yamunotri.JPG/1280px-Yamuna_at_Yamunotri.JPG"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Yamuna_at_Yamunotri.JPG/1280px-Yamuna_at_Yamunotri.JPG",
+    "city": "Uttarkashi",
+    "state": "Uttarakhand",
+    "category": "Other",
+    "rating": "4.7",
+    "totalVisitors": 2550095,
+    "description": "The sacred Yamunotri Temple located in Uttarkashi, Uttarakhand is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Meenakshi Temple",
     "location": "Madurai, Tamil Nadu",
     "search": "Meenakshi Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg/1280px-An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg/1280px-An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "category": "Devi",
+    "rating": "4.7",
+    "totalVisitors": 407657,
+    "description": "The sacred Meenakshi Temple located in Madurai, Tamil Nadu is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Amarnath Cave Temple",
     "location": "Jammu and Kashmir",
     "search": "Amarnath Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cave_Temple_of_Lord_Amarnath.jpg/1280px-Cave_Temple_of_Lord_Amarnath.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cave_Temple_of_Lord_Amarnath.jpg/1280px-Cave_Temple_of_Lord_Amarnath.jpg",
+    "city": "Jammu and Kashmir",
+    "state": "Jammu and Kashmir",
+    "category": "Other",
+    "rating": "4.0",
+    "totalVisitors": 2936245,
+    "description": "The sacred Amarnath Cave Temple located in Jammu and Kashmir, Jammu and Kashmir is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Lingaraja Temple",
     "location": "Bhubaneswar, Odisha",
     "search": "Lingaraja Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Lingaraj_Temple_%2C_Bhubaneswar.jpg/1280px-Lingaraj_Temple_%2C_Bhubaneswar.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Lingaraj_Temple_%2C_Bhubaneswar.jpg/1280px-Lingaraj_Temple_%2C_Bhubaneswar.jpg",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "category": "Other",
+    "rating": "4.5",
+    "totalVisitors": 1917669,
+    "description": "The sacred Lingaraja Temple located in Bhubaneswar, Odisha is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Tirupati Balaji Temple",
     "location": "Tirumala, Andhra Pradesh",
     "search": "Venkateswara Temple, Tirumala",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
+    "city": "Tirumala",
+    "state": "Andhra Pradesh",
+    "category": "Vishnu",
+    "rating": "4.3",
+    "totalVisitors": 2747189,
+    "description": "The sacred Tirupati Balaji Temple located in Tirumala, Andhra Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Kanchipuram Temples",
     "location": "Kanchipuram, Tamil Nadu",
     "search": "Kanchipuram",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Parameswara_Vinnagaram.JPG/1280px-Parameswara_Vinnagaram.JPG"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Parameswara_Vinnagaram.JPG/1280px-Parameswara_Vinnagaram.JPG",
+    "city": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "category": "Other",
+    "rating": "4.7",
+    "totalVisitors": 3550176,
+    "description": "The sacred Kanchipuram Temples located in Kanchipuram, Tamil Nadu is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Khajuraho Temple",
     "location": "Khajuraho, Madhya Pradesh",
     "search": "Khajuraho Group of Monuments",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/1_Khajuraho.jpg/1280px-1_Khajuraho.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/1_Khajuraho.jpg/1280px-1_Khajuraho.jpg",
+    "city": "Khajuraho",
+    "state": "Madhya Pradesh",
+    "category": "Other",
+    "rating": "4.1",
+    "totalVisitors": 448291,
+    "description": "The sacred Khajuraho Temple located in Khajuraho, Madhya Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Virupaksha Temple",
     "location": "Hampi, Karnataka",
     "search": "Virupaksha Temple, Hampi",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg/1280px-Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg/1280px-Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg",
+    "city": "Hampi",
+    "state": "Karnataka",
+    "category": "Other",
+    "rating": "4.4",
+    "totalVisitors": 861374,
+    "description": "The sacred Virupaksha Temple located in Hampi, Karnataka is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Akshardham Temple",
     "location": "Delhi, Delhi",
     "search": "Swaminarayan Akshardham (New Delhi)",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/1280px-Jama_Masjid_2011.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/1280px-Jama_Masjid_2011.jpg",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Other",
+    "rating": "4.7",
+    "totalVisitors": 2668251,
+    "description": "The sacred Akshardham Temple located in Delhi, Delhi is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Shri Digambar Jain Lal Mandir",
     "location": "Delhi, Delhi",
     "search": "Shri Digambar Jain Lal Mandir",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/1280px-Jama_Masjid_2011.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/1280px-Jama_Masjid_2011.jpg",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Jain",
+    "rating": "4.9",
+    "totalVisitors": 1988942,
+    "description": "The sacred Shri Digambar Jain Lal Mandir located in Delhi, Delhi is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Gomateshwara Temple",
     "location": "Shravanabelagola, Karnataka",
     "search": "Gommateshwara statue",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Gommateshwara%2C_Shravanabelagola.jpg/1280px-Gommateshwara%2C_Shravanabelagola.jpg"
+    "image": "",
+    "city": "Shravanabelagola",
+    "state": "Karnataka",
+    "category": "Other",
+    "rating": "4.1",
+    "totalVisitors": 4877298,
+    "description": "The sacred Gomateshwara Temple located in Shravanabelagola, Karnataka is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Ranakpur Temple",
     "location": "Pali, Rajasthan",
     "search": "Ranakpur Jain temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chaumukha_Jain_temple_at_Ranakpur_in_Aravalli_range_near_Udaipur_Rajasthan_India.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chaumukha_Jain_temple_at_Ranakpur_in_Aravalli_range_near_Udaipur_Rajasthan_India.jpg",
+    "city": "Pali",
+    "state": "Rajasthan",
+    "category": "Other",
+    "rating": "4.2",
+    "totalVisitors": 1325280,
+    "description": "The sacred Ranakpur Temple located in Pali, Rajasthan is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Shirdi Sai Baba Temple",
     "location": "Shirdi, Maharashtra",
     "search": "Sai Baba of Shirdi",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shirdi_Sai_Baba_3.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shirdi_Sai_Baba_3.jpg",
+    "city": "Shirdi",
+    "state": "Maharashtra",
+    "category": "Other",
+    "rating": "4.1",
+    "totalVisitors": 4035818,
+    "description": "The sacred Shirdi Sai Baba Temple located in Shirdi, Maharashtra is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Shri Padmanabhaswamy Temple",
-    "location": "Trivendrum, Kerala",
+    "location": "Trivendruhttpsm, Kerala",
     "search": "Padmanabhaswamy Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Sree_Padmanabhaswamy_temple_01.jpg/1280px-Sree_Padmanabhaswamy_temple_01.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Sree_Padmanabhaswamy_temple_01.jpg/1280px-Sree_Padmanabhaswamy_temple_01.jpg",
+    "city": "Trivendruhttpsm",
+    "state": "Kerala",
+    "category": "Other",
+    "rating": "4.8",
+    "totalVisitors": 1941965,
+    "description": "The sacred Shri Padmanabhaswamy Temple located in Trivendruhttpsm, Kerala is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Dwarkadhish Temple",
     "location": "Dwarka, Gujarat",
     "search": "Dwarkadhish Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Dwarakadheesh_Temple%2C_2014.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Dwarakadheesh_Temple%2C_2014.jpg",
+    "city": "Dwarka",
+    "state": "Gujarat",
+    "category": "Other",
+    "rating": "4.3",
+    "totalVisitors": 1801134,
+    "description": "The sacred Dwarkadhish Temple located in Dwarka, Gujarat is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Laxminarayan Temple",
     "location": "Delhi, Delhi",
     "search": "Laxminarayan Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Laxminarayan_Temple_in_New_Delhi_03-2016.jpg/1280px-Laxminarayan_Temple_in_New_Delhi_03-2016.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Laxminarayan_Temple_in_New_Delhi_03-2016.jpg/1280px-Laxminarayan_Temple_in_New_Delhi_03-2016.jpg",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Other",
+    "rating": "5.0",
+    "totalVisitors": 1705113,
+    "description": "The sacred Laxminarayan Temple located in Delhi, Delhi is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Iskcon Temple",
     "location": "Vrindavan, Uttar Pradesh",
     "search": "Prem Mandir, Vrindavan",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/PremMandirSideViewFromCanteen.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/PremMandirSideViewFromCanteen.jpg",
+    "city": "Vrindavan",
+    "state": "Uttar Pradesh",
+    "category": "Other",
+    "rating": "4.9",
+    "totalVisitors": 4334286,
+    "description": "The sacred Iskcon Temple located in Vrindavan, Uttar Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Mahabodhi Temple",
     "location": "Gaya, Bihar",
     "search": "Mahabodhi Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg",
+    "city": "Gaya",
+    "state": "Bihar",
+    "category": "Other",
+    "rating": "4.1",
+    "totalVisitors": 3797234,
+    "description": "The sacred Mahabodhi Temple located in Gaya, Bihar is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Kamakhya Temple",
     "location": "Guwahati, Assam",
     "search": "Kamakhya Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Kamakhya_Temple_-_DEV_8829.jpg/1280px-Kamakhya_Temple_-_DEV_8829.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Kamakhya_Temple_-_DEV_8829.jpg/1280px-Kamakhya_Temple_-_DEV_8829.jpg",
+    "city": "Guwahati",
+    "state": "Assam",
+    "category": "Devi",
+    "rating": "4.1",
+    "totalVisitors": 3500188,
+    "description": "The sacred Kamakhya Temple located in Guwahati, Assam is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Neelkanth Mahadev Temple",
     "location": "Rishikesh, Uttarakhand",
     "search": "Neelkanth Mahadev Temple",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Trayambakeshwar_Temple_VK.jpg/1280px-Trayambakeshwar_Temple_VK.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Trayambakeshwar_Temple_VK.jpg/1280px-Trayambakeshwar_Temple_VK.jpg",
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "category": "Shiva",
+    "rating": "4.1",
+    "totalVisitors": 4442772,
+    "description": "The sacred Neelkanth Mahadev Temple located in Rishikesh, Uttarakhand is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Mukteswara Temple",
     "location": "Bhubaneswar, Odisha",
     "search": "Mukteshvara Temple, Bhubaneswar",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Muktesvar_Temple.jpg/1280px-Muktesvar_Temple.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Muktesvar_Temple.jpg/1280px-Muktesvar_Temple.jpg",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "category": "Other",
+    "rating": "4.3",
+    "totalVisitors": 138794,
+    "description": "The sacred Mukteswara Temple located in Bhubaneswar, Odisha is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Sri Ranganathaswamy Temple",
     "location": "Srirangam, Tamil Nadu",
     "search": "Ranganathaswamy Temple, Srirangam",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Ranganathaswamy_temple_tiruchirappalli.jpg/1280px-Ranganathaswamy_temple_tiruchirappalli.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Ranganathaswamy_temple_tiruchirappalli.jpg/1280px-Ranganathaswamy_temple_tiruchirappalli.jpg",
+    "city": "Srirangam",
+    "state": "Tamil Nadu",
+    "category": "Other",
+    "rating": "4.3",
+    "totalVisitors": 3240697,
+    "description": "The sacred Sri Ranganathaswamy Temple located in Srirangam, Tamil Nadu is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Khatushyam Baba Temple",
     "location": "Sikar, Rajasthan",
     "search": "Khatushyam Temple",
-    "image": "/temple-images/khatushyam-baba-temple-1773071915678.jpg"
+    "image": "/temple-images/khatushyam-baba-temple-1773071915678.jpg",
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "category": "Other",
+    "rating": "4.9",
+    "totalVisitors": 374693,
+    "description": "The sacred Khatushyam Baba Temple located in Sikar, Rajasthan is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Salasar Balaji Temple",
     "location": "Churu, Rajasthan",
     "search": "Salasar Balaji",
-    "image": "/temple-images/salasar-balaji-temple-1773071916644.jpg"
+    "image": "/temple-images/salasar-balaji-temple-1773071916644.jpg",
+    "city": "Churu",
+    "state": "Rajasthan",
+    "category": "Vishnu",
+    "rating": "4.1",
+    "totalVisitors": 942116,
+    "description": "The sacred Salasar Balaji Temple located in Churu, Rajasthan is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Dilwara Jain Temple",
     "location": "Mount Abu, Rajasthan",
     "search": "Dilwara Temples",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Delwada.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Delwada.jpg",
+    "city": "Mount Abu",
+    "state": "Rajasthan",
+    "category": "Jain",
+    "rating": "4.8",
+    "totalVisitors": 4435226,
+    "description": "The sacred Dilwara Jain Temple located in Mount Abu, Rajasthan is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   },
   {
     "templeName": "Shri Mahakaleshwar Temple",
     "location": "Ujjain, Madhya Pradesh",
     "search": "Mahakaleshwar Jyotirlinga",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/1280px-Mahakaleshwar_Temple%2C_Ujjain.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/1280px-Mahakaleshwar_Temple%2C_Ujjain.jpg",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "category": "Other",
+    "rating": "4.2",
+    "totalVisitors": 1140670,
+    "description": "The sacred Shri Mahakaleshwar Temple located in Ujjain, Madhya Pradesh is one of the most revered pilgrimage sites in India. Millions of devotees visit annually to seek blessings.",
+    "nearbyServices": {
+      "hotels": [
+        {
+          "name": "Hotel Divine",
+          "distance": "500m",
+          "rating": 4.2,
+          "priceRange": "₹1500 - ₹3000"
+        },
+        {
+          "name": "Pilgrim Rest",
+          "distance": "1.2km",
+          "rating": 4.5,
+          "priceRange": "₹2000 - ₹4500"
+        }
+      ],
+      "food": [
+        {
+          "name": "Pure Veg Bhojnalaya",
+          "distance": "200m",
+          "rating": 4,
+          "type": "Restaurant"
+        },
+        {
+          "name": "Sagar Ratna",
+          "distance": "1km",
+          "rating": 4.3,
+          "type": "Restaurant"
+        }
+      ],
+      "parking": [
+        {
+          "name": "Temple Main Parking",
+          "distance": "300m",
+          "capacity": "200 Cars",
+          "isPaid": true
+        }
+      ]
+    },
+    "travelOptions": {
+      "airport": {
+        "name": "Nearest Domestic Airport",
+        "distance": "45 km"
+      },
+      "railway": {
+        "name": "Main City Railway Station",
+        "distance": "12 km"
+      },
+      "bus": {
+        "name": "City Bus Stand",
+        "distance": "5 km"
+      }
+    }
   }
 ]
